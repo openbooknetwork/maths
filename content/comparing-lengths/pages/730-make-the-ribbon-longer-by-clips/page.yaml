@@ -1,0 +1,4 @@
+title: "Make the ribbon longer by clips"
+hesap:
+  scene: measure/line-up
+  challenge: { goal: longer-by, straw: [3, 8], by: [2, 6] }

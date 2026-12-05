@@ -1,0 +1,7 @@
+title: "Draw a line with the ruler"
+hesap:
+  scene: measure/ruler
+  tool: ruler
+  to: 15
+  draw: { at: 0 }
+  readout: [right, length]

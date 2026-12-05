@@ -1,0 +1,5 @@
+Lengths in centimetres come up all the time, so there is a short way to write them. You write the number, a space and cm, as in 9 cm. The letters cm are short for centimetre. You write cm the same way after every number, with no s and no full stop. When you read a length aloud, you say the whole word, so 1 cm is read "1 centimetre", and 9 cm is read "9 centimetres".
+
+Take the crayon from "The centimetre", with its 9 centimetre cubes laid along it. The count of cubes is 9, and each cube is one centimetre long, so the crayon is 9 centimetres long. Written the short way, that is 9 cm. Now think back to "Four hand spans". If you phoned the timber shop and asked for a board in centimetres, the carpenter's centimetre would be just as long as yours, so the board would come out the length you meant.
+
+On the figure, the crayon starts with its 9 cubes laid, and the Cubes readout now shows [9](@count). The length is written on the crayon only while the row of cubes measures the crayon. Right now it is [9 cm](@length). Tap the written length, and it is written out in words. Tap it again, and it is written the short way again.

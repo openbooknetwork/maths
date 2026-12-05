@@ -1,0 +1,4 @@
+title: "Cut the shape into quarters"
+hesap:
+  scene: parts/cut
+  challenge: { goal: cut-quarters, shapes: [square, rectangle, circle] }

@@ -6,5 +6,4 @@ There are five counters in the tray. Drag a counter to move it, and tap a counte
 
 - Spread the counters far apart, then tap each one to count it.
 - Press Clear, push the counters close together, and count them again.
-
-However you place the counters, the "How many" readout shows 5 once every counter has its number.
+- However you place the counters, the "How many" readout shows 5 once every counter has its number.

@@ -1,5 +1,5 @@
-# The pages plugins/checks/text.mjs lets through with more than its budget of words, each with the reason its concept
-# needs them, as "The length of a text" in agents/text.md says.
+# The pages plugins/checks/text.mjs lets through with more than its limit of 250 words, each with the reason its
+# concept needs them, as "How long" in agents/text.md says. The overseer adds a line, and nobody else.
 #   long:
 #     <story>/<page id>: <the reason, in one sentence>
 long:

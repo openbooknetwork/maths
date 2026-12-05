@@ -6,6 +6,6 @@ The 3 jars sold in the morning are already in the Morning crate. Work out both a
 
 - Next to "Sold in the", pick Afternoon.
 - Tap the shelf 5 times. Each tap sells one jar into the Afternoon crate.
+- The "Jars sold" readout shows [3 + 0 = 3](@written), and the "Jars left" readout shows [10 − 3 = 7](@written-left). Each jar you sell adds 1 to the jars sold and takes 1 from the jars left, so the two numbers after = always make 10.
+- Once you have sold 5 in the afternoon, see whether the two readouts match your answers.
 - Tap a crate to put its last jar back on the shelf.
-
-The "Jars sold" readout shows [3 + 0 = 3](@written), and the "Jars left" readout shows [10 − 3 = 7](@written-left). Each jar you sell adds 1 to the jars sold and takes 1 from the jars left, so the two numbers after = always make 10. Once you have sold 5 in the afternoon, see whether the two readouts match your answers. Then sell every jar that is left, and the "Jars left" readout ends at `10 − 10 = 0`.

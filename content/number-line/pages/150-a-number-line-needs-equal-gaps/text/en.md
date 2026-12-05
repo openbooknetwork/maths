@@ -6,5 +6,4 @@ The figure has that line, and one more mark on it is out of place. The words und
 
 - Press "Jump right" until the point is on 10, and compare the arcs. A mark is out of place when the arc on one side of it is longer than most, and the arc on its other side is shorter.
 - Drag each of those marks until the arcs on its two sides look the same length.
-
-Once both marks are nearly in place, they move onto their places and the words change.
+- Once both marks are nearly in place, they move onto their places and the words change.

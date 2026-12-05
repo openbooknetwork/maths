@@ -1,0 +1,7 @@
+title: "Line up the ends at the start line"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: ribbon, length: 30, place: 1, at: 18 }
+    - { kind: ribbon, length: 40, place: 2, at: 6 }
+  reading: true

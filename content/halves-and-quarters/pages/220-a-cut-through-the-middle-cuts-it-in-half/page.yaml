@@ -1,0 +1,10 @@
+title: "A cut through the middle cuts it in half"
+hesap:
+  scene: parts/cut
+  middle: true
+  fit: true
+  wholes:
+    - shape: { segment: [square, rectangle, circle], start: square }
+      cuts:
+        - { angle: 0, move: turn }
+  readout: [parts, equal]

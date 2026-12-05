@@ -1,0 +1,9 @@
+title: "Two cuts make four parts"
+hesap:
+  scene: parts/cut
+  wholes:
+    - shape: square
+      cuts:
+        - { angle: 0, at: -1, move: free }
+        - { angle: 90, at: 2, move: free }
+  readout: [parts, equal]

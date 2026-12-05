@@ -6,6 +6,7 @@ That number is the determinant of A, and it comes straight from the four entries
 
 [det A = ad − bc = 2 × 2 − 1 × 0 = 4](@formula-det)
 
-Drag j towards i. The parallelogram gets thinner and the determinant shrinks. When i and j lie on one line, the plane is squashed flat and det A = 0.
-
-Keep going until j passes to the other side of i. The determinant turns negative, the square changes colour and the F reads backwards. The plane has turned over. Without its minus sign, the determinant is still the area.
+Drag j towards i. The parallelogram gets thinner and the determinant shrinks. When i and j lie on one line, the plane
+is squashed flat and det A = 0. Keep going until j passes to the other side of i. The determinant turns negative, the
+square changes colour and the F reads backwards. The plane has turned over. Without its minus sign, the determinant is
+still the area.

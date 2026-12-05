@@ -1,0 +1,10 @@
+title: "Four equal parts are quarters"
+hesap:
+  scene: parts/cut
+  middle: true
+  halve: true
+  wholes:
+    - shape: square
+      cuts:
+        - { angle: 0 }
+  readout: [parts, equal]

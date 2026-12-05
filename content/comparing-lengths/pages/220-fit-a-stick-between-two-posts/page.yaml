@@ -1,0 +1,10 @@
+title: "Fit a stick between two posts"
+hesap:
+  scene: measure/line-up
+  spaces:
+    - { kind: posts, length: 30, place: 1, at: 0 }
+  objects:
+    - { kind: stick, length: 36, place: 2, at: 6 }
+    - { kind: stick, length: 24, place: 3, at: 0 }
+    - { kind: stick, length: 30, place: 4, at: 9 }
+  reading: true

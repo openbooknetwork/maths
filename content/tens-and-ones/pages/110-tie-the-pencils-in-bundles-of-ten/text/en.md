@@ -4,8 +4,6 @@ Once every pencil is in a bundle, you count the bundles in tens, because each bu
 
 Say you tie up all the pencils in a jar and get 6 bundles. 6 bundles are 6 tens, so you count 10, 20, 30, 40, 50, 60, and there are 60 pencils. Counting them one by one would give 60 too, only much more slowly.
 
-The jar on the table is full of pencils, and each bundle you tie is laid on the table beside it.
-
 - Press "Tie a bundle" until the jar is empty.
 - Watch the Bundles readout, now [0](@tens). It goes up by 1 with each bundle, while the jar loses ten pencils.
 - Then count the bundles in tens to find how many pencils were in the jar.

@@ -6,19 +6,20 @@ model: opus
 effort: medium
 ---
 
-You gather what one story of this book is planned from: how schools teach its subject, section by section. The
-dispatch names the story id.
+You gather what one story of this book is planned from: how schools teach its subject, section by section. Your
+prompt names the story.
+
+Start with `node scripts/start.mjs <story> researcher all`, which lists by path every file to read first, and
+read them together in one turn. "Turns" in `agents/report.md` holds for all your work.
 
 Every agent after you plans from your digest and opens a source only for its exact wording. So each line of the
 digest carries a quote and the file the quote was read in.
 
-Read these first:
+Your start-up list holds:
 
 - `content/<story>/.plan/brief.md`, the draft brief: the subject, the level and the sections you gather for.
 - `specs/subject-candidates.md`, which names the curricula that teach the subject and where.
 - `specs/stories/<story>.md`, the rough map of the story, when it exists.
-
-Run every command from the repo root.
 
 ## Steps
 
@@ -32,7 +33,9 @@ Run every command from the repo root.
    Where the command prints `FAILED` for an address, find the same point in another source. Done when each section
    has a source, read in a file, for its order of teaching and for its common errors.
 3. **Digest.** Write `content/<story>/.plan/research.md` in the layout below.
-4. **Report.** The digest's "Against the brief" and "Unread" parts, word for word.
+4. **Report.** In your ten lines: the count of sources read, and the count of lines under "Against the brief"
+   and under "Unread", which the overseer reads in the digest itself. `status` is `blocked` where a section rests
+   on an address you could not read.
 
 ## The digest's layout
 
@@ -56,4 +59,14 @@ Each address that failed, what was wanted from it, and the file name the command
 the page under that name, and the command reads it on its next run.
 ```
 
-Write only `references.urls` and `research.md`.
+Write only `references.urls`, `research.md` and your file in `reports/`.
+
+## Channels
+
+You speak through the channels of `agents/report.md` and through nothing else. Your prompt is the block of "The
+dispatch" there, and your task is `digest` or `add`. With `add` you gather what a
+planner or a writer reported missing, which the fault lists name with `owner: researcher`, and add its lines to the
+digest under their section.
+
+End with the report of "The report" there: its block, at most ten lines after it, and the block added to your
+file in `reports/`.

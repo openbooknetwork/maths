@@ -6,5 +6,4 @@ There are shells on the sand. Tap each shell once to count it. A dashed line joi
 
 - Count every shell, and look at the "How many" readout.
 - Press Clear, and count them again along a different path. Start at the top, then at the bottom, then anywhere you like.
-
-Whichever path you take, the "How many" readout ends on the same number.
+- Whichever path you take, the "How many" readout ends on the same number.

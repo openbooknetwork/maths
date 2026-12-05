@@ -1,0 +1,9 @@
+title: "The centimetre"
+hesap:
+  scene: measure/ruler
+  tool: none
+  objects:
+    - { kind: crayon, length: 9, place: 1 }
+  unit: cube
+  spell: true
+  readout: [count, length]

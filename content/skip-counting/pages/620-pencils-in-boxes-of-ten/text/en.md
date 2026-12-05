@@ -3,9 +3,8 @@ tens and say one number for ten pencils. Then you count on the loose pencils in 
 
 Count the boxes first: 10, 20, 30, 40. Then say the next number for each loose pencil: 41, 42, 43, 44, 45, 46, 47.
 There are 47 pencils. You said 11 numbers, where counting every pencil means saying 47. Take care not to mix up
-the 4 boxes with the 47 pencils.
-
-If you count the loose pencils first and then count in tens from 7, you say 17, 27, 37, 47 and land on 47 too.
+the 4 boxes with the 47 pencils. If you count the loose pencils first and then count in tens from 7, you say 17, 27,
+37, 47 and land on 47 too.
 
 On the number line, each box is drawn over a jump of 10 and each loose pencil over a jump of 1. The number at the
 point is how many pencils you have counted so far. Make the teacher's count.

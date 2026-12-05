@@ -14,7 +14,8 @@ you can.
 2. **The reader understands the idea, and why it works.** A text that lists steps and explains nothing has failed.
 3. **It sounds like a person.** A tutor explaining something to one learner, in ordinary English.
 4. **The terms and the conventions of the book hold.** They are in the last section of this file.
-5. **It is short.** Nothing is there that the reader could do without.
+5. **It is short.** Nothing is there that the reader could do without. "How long" gives the limit on its words
+   and "The shape" the limit on its paragraphs.
 
 ## The voice
 
@@ -86,10 +87,29 @@ Most texts do three things, in this order.
    Explain as much as the idea is hard, and no more. The reader should see the idea work before they touch
    anything.
 3. **Hand over the figure.** Say what is on the figure, what to try, and what to watch for. When there are a few
-   things to try, make them a short list. Explain a little here too when the reader needs it to make sense of what
-   they see.
+   things to try, make them the text's one list, as "The shape" says. Each thing to try shows the idea at work: the
+   reader does something, and what the figure does in reply is the idea of the first part.
 
-A reader should be able to learn the idea from the first two parts with the figure out of sight.
+A reader should be able to learn the idea from the first two parts with the figure out of sight. The third part
+then lets them try it themselves.
+
+A text explains one idea and says how the figure shows it. A sentence that reports a part of the figure the reader
+does not need for the idea comes out.
+
+### The shape
+
+A text is at most four paragraphs, or at most three paragraphs and one list.
+
+- The list is the directions for the figure: what the reader does on it, and what to watch for as they do. The
+  idea and the worked example stay in the paragraphs.
+- The list has at most five items. Where the figure has more to try, keep the ones that show the idea and leave
+  out a control whose label says what it does.
+- A text has one list. A second set of things is a sentence with commas.
+- A calculation set out on a line of its own belongs to the paragraph before it.
+
+`kitap check` prints a `shape` note for a text that breaks one of these, and the hook hands it to you as you save.
+A text that needs a fifth paragraph says something twice or teaches two ideas: cut it or propose a split, as "How
+long" says.
 
 This order is the default, and it serves the reader. Change it when the page needs something else:
 
@@ -133,9 +153,9 @@ watch for leaves the reader pressing them without learning anything.
 
 ## How long
 
-Aim for the shortest text that still teaches the idea clearly. About 300 words is the guide, and `kitap check`
-notes a text that runs longer. A clear explanation comes first: when the idea needs more words to be understood,
-use them.
+A text has at most 250 words. `kitap check` prints a `length` note for a text that runs longer, and a hook hands
+you that note as you save the text. A page holds one idea and one example, and 250 words teach both. Aim for the
+shortest text that still teaches the idea clearly.
 
 For each sentence, ask whether the reader would find the idea harder to understand without it. If they would, it
 stays, even when the figure shows something similar. A figure shows that a thing happens. Only the text can say why.
@@ -148,7 +168,7 @@ When a text runs long, look for cuts in this order:
 4. A sentence that only reads a label or a readout back to the reader.
 5. A step for a control whose label already says what it does, such as Roll.
 
-Keep these, however long the text gets:
+Keep these when you cut:
 
 - The reasoning in the worked example.
 - The answer to a question the text itself asks.
@@ -156,13 +176,14 @@ Keep these, however long the text gets:
 
 Never squeeze a sentence to save words. Drop a whole sentence instead.
 
-A text over 300 words is right when every sentence helps the reader understand. It is wrong when it repeats
-itself or says what the figure already makes plain. Name each page over 300 words in your report, with the
-reason in one sentence.
+A text that is still over 250 words after those cuts teaches too much for one page. A page that runs long because
+it teaches two ideas becomes two pages: propose the split in your report, with the reason and what the reader does
+differently on each page, since a second page needs its own thing to do on the figure. When the second idea has
+nothing new to do, keep one page and trim it.
 
-A page that runs long because it teaches two ideas may become two pages. Propose the split in your report, with
-the reason and what the reader does differently on each page: a second page needs its own thing to do on the
-figure. When the second idea has nothing new to do, keep one page and trim it.
+A page stays over 250 words only by a ruling. Name the page under `unresolved` in your report, with its word count
+and the reason in one sentence. The overseer then lists it under `long` in `plugins/checks/text.yaml` with that
+reason, or sends it back to be cut or split.
 
 ## About the samples in this file
 
@@ -190,9 +211,10 @@ reuse its sentences.
 ## The book's conventions
 
 These keep the book consistent. `kitap check` tests a few of them. It fails a text that speaks of the page or has
-an em dash or a semicolon. It also prints notes, on a text over 300 words, a sentence two pages share or a
-control named in the first paragraph. A note is for you to weigh: fix what is a real fault, and leave good prose
-as it is.
+an em dash or a semicolon. It also prints notes, on a text over 250 words, a text with too many paragraphs or
+list items, a sentence two pages share or a control named in the first paragraph. The `length` note is the limit
+of "How long" and the `shape` note the limit of "The shape". Every other note is for you to weigh: fix what is a
+real fault, and leave good prose as it is.
 
 **Terms**
 
@@ -221,7 +243,8 @@ as it is.
 - Do not put the noun it counts after a link. "Holds [1](@n) counters" goes wrong at 1. Write "The Counters readout
   now shows [1](@n)."
 - The readouts on the figure already show every value. Link one in the text only when it helps to see it change
-  among the words. One or two links go in a sentence. Three or more go in a list, one to a line.
+  among the words. One or two links go in a sentence. Three or more go in the text's list, each in the direction
+  that changes it.
 
 **How things are written down**
 
@@ -242,10 +265,10 @@ as it is.
 **Sentences and lists**
 
 - Explanations are full sentences, each with a subject and a verb.
-- When you list things, pick what reads more easily. Short items sit in a sentence with commas. Longer items, or
-  several steps to try, read better as a list. Sentences that build on each other stay a paragraph, because a list
-  would cut the "so" between them.
-- A sentence introduces a list. Each item is a full sentence, or finishes the sentence that introduces it.
+- A text's one list holds the directions for the figure, as "The shape" says. Anything else you list goes in a
+  sentence with commas. Sentences that build on each other stay a paragraph, because a list would cut the "so"
+  between them.
+- Each item of the list is a full sentence, or finishes the sentence that introduces the list.
 
 **Titles**
 

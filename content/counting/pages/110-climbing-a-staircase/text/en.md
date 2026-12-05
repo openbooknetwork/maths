@@ -2,9 +2,7 @@ The steps of a staircase are numbered from the bottom: 1, 2, 3 and so on. The fl
 
 Say you are standing on step 3. You go up two steps, and you count on from 3: 4, 5. Now you are on step 5. Then you go down four steps, and you count back from 5: 4, 3, 2, 1. You end up on step 1.
 
-The staircase has 20 steps, each with its number on its front, and a person is standing on step 3.
+The staircase has 20 steps, each with its number on its front, and a person is standing on step [3](@count).
 
 - Drag the person up the stairs, and say each step's number before they reach it. Each step up takes you to the next number.
 - Climb past step 10, then come back down to the floor, and count back as you go.
-
-The person is on step [3](@count) now.

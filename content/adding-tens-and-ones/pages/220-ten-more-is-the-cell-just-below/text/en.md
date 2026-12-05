@@ -3,9 +3,8 @@ less is in the cell just above. Down a column the ones digit stays the same, and
 each row to the next.
 
 Take 58. The cell just below it holds 68, so ten more than 58 is 68. The cell just above holds 48, so ten less than
-58 is 48. All three end in 8, like every number in that column from 8 down to 98.
-
-Ten more than 90 is 100, the last cell. Ten less than 10 is 0, on the dashed tile left of the square.
+58 is 48. All three end in 8, like every number in that column from 8 down to 98. Ten more than 90 is 100, the last
+cell. Ten less than 10 is 0, on the dashed tile left of the square.
 
 The point is on [58](@point). "Ten more" shows [68](@ten-more) and "Ten less" shows [48](@ten-less). Tap either
 number to light its cell.

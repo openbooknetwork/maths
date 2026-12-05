@@ -1,0 +1,4 @@
+title: "Pull the tape out to a length"
+hesap:
+  scene: measure/ruler
+  challenge: { goal: pull-tape, length: [105, 195] }

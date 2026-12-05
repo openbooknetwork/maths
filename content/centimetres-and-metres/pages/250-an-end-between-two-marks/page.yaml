@@ -1,0 +1,9 @@
+title: "An end between two marks"
+hesap:
+  scene: measure/ruler
+  tool: ruler
+  to: 15
+  objects:
+    - { kind: crayon, length: 6.8 }
+    - { kind: leaf, length: 4.3 }
+  readout: [right-crayon, length-crayon, right-leaf, length-leaf]

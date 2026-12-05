@@ -4,6 +4,4 @@ Take `45 + 31`. 4 tens and 3 tens make 7 tens, and 5 ones and 1 one make 6 ones,
 
 The 3 in 31 counts tens, so it goes with the 4 tens of 45. If you mix up the places and read 31 as 1 ten and 3 ones, you add 13 and get 58, which is wrong.
 
-The Tens and Ones steppers change the first number, [45](@first), in red. "Tens added" and "Ones added" change the second, [31](@second), in blue.
-
-Try the steps of the example, then step any place and watch the sum, [76](@sum). The digit of the other place stays the same, and so does its line under the chart.
+The Tens and Ones steppers change the first number, [45](@first), in red. "Tens added" and "Ones added" change the second, [31](@second), in blue. Try the steps of the example, then step any place and watch the sum, [76](@sum). The digit of the other place stays the same, and so does its line under the chart.

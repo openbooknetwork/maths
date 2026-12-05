@@ -1,0 +1,9 @@
+title: "One of two equal parts is one half"
+hesap:
+  scene: parts/cut
+  tap: shade
+  wholes:
+    - shape: circle
+      cuts:
+        - { angle: 0 }
+  readout: [parts, equal, name]

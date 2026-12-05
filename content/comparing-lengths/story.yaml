@@ -1,0 +1,11 @@
+id: comparing-lengths
+title: "Comparing lengths"
+cover_dark: comparing-lengths-cover-dark-84e4c3
+cover: comparing-lengths-cover-light-830146
+level: beginner
+draft: true
+summary: "Line up the ends to see which of two objects is longer, and put several in order. Carry a length with a string to compare two things that cannot meet, then measure a length by counting paper clips laid end to end."
+languages: [en]
+default_language: en
+hesap:
+  cover: { page: height-is-a-length-from-the-floor-up, caption: "Two children stand in a row, one on the floor and one on a box, ready to be compared from one floor." }

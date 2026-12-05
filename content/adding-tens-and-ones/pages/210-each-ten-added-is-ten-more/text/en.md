@@ -3,9 +3,9 @@ so when you add it, the tens digit goes up by 1 and the ones digit stays the sam
 digit goes down by 1.
 
 Take `26 + 30`. 26 has 2 tens and 6 ones. The first ten you add makes 3 tens and 6 ones, so ten more than 26 is 36.
-The other way round, 36 is ten more than 26. Each ten after that is ten more again, 46 and then
-56. Or you can add the tens at once. 30 is 3 tens, and 2 tens and 3 tens make 5 tens, just as `2 + 3 = 5`. You add
-no ones, so the 6 ones stay and `26 + 30 = 56`.
+The other way round, 36 is ten more than 26. Each ten after that is ten more again, 46 and then 56. Or you can add
+the tens at once. 30 is 3 tens, and 2 tens and 3 tens make 5 tens, just as `2 + 3 = 5`. You add no ones, so the 6 ones
+stay and `26 + 30 = 56`.
 
 The red blocks show 26, and each blue rod with dots is a ten you add. "Ten more" shows [36](@ten-more) and "Ten less"
 shows [16](@ten-less).

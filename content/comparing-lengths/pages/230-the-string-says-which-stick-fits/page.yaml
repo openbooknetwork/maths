@@ -1,0 +1,10 @@
+title: "The string says which stick fits"
+hesap:
+  scene: measure/line-up
+  spaces:
+    - { kind: posts, length: 27, place: 1, at: 0 }
+  objects:
+    - { kind: stick, length: 33, place: 2, at: 3, fixed: true }
+    - { kind: stick, length: 21, place: 3, at: 12, fixed: true }
+  string: true
+  reading: true

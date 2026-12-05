@@ -1,0 +1,10 @@
+title: "A metre is 100 centimetres"
+hesap:
+  scene: measure/ruler
+  look: floor
+  tool: tape
+  to: 120
+  pull: 40
+  objects:
+    - { kind: door, place: 1 }
+  readout: [length]

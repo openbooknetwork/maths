@@ -1,0 +1,10 @@
+title: "Estimate, then check"
+hesap:
+  scene: measure/ruler
+  tool: strip
+  to: 20
+  objects:
+    - { kind: feather, length: 13, place: 1, at: 0, fixed: true }
+  estimate: { stepper: [1, 20], start: 10 }
+  measure: true
+  readout: [length, check]

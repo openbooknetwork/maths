@@ -1,0 +1,8 @@
+title: "Carry a length with a string"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: ribbon, length: 36, place: 1, at: 0, fixed: true }
+    - { kind: ribbon, length: 30, place: 2, at: 12, fixed: true }
+  string: true
+  reading: true

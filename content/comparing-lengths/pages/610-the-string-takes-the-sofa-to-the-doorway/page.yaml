@@ -1,0 +1,10 @@
+title: "The string takes the sofa to the doorway"
+hesap:
+  scene: measure/line-up
+  look: rooms
+  objects:
+    - { kind: sofa, length: 85 }
+  spaces:
+    - { kind: doorway, length: 90 }
+  string: true
+  reading: true

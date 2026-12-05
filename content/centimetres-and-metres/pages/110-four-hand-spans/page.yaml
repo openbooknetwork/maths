@@ -1,0 +1,16 @@
+title: "Four hand spans"
+hesap:
+  scene: measure/ruler
+  tool: none
+  objects:
+    - kind: board
+      length: 60
+      place: 1
+      fixed: true
+      laid:
+        - { at: 0, unit: hand-span-a }
+        - { at: 15, unit: hand-span-a }
+        - { at: 30, unit: hand-span-a }
+        - { at: 45, unit: hand-span-a }
+  unit: hand-span-b
+  readout: [hand-spans-a, hand-spans-b]

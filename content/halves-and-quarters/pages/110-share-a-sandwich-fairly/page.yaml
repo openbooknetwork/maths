@@ -1,0 +1,8 @@
+title: "Share a sandwich fairly"
+hesap:
+  scene: parts/cut
+  look: sandwich
+  wholes:
+    - shape: square
+      cuts:
+        - { angle: 0, at: -3, move: slide }

@@ -1,0 +1,9 @@
+title: "Count the spaces between the ends"
+hesap:
+  scene: measure/ruler
+  tool: ruler
+  to: 15
+  objects:
+    - { kind: feather, length: 7, place: 1, at: 4 }
+  tap: spaces
+  readout: [left, right, spaces, marks]

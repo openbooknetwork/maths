@@ -1,0 +1,8 @@
+title: "Shade the fraction of the shape"
+hesap:
+  scene: parts/cut
+  challenge:
+    goal: shade-fraction
+    shapes: [square, rectangle, circle]
+    parts: [4, 8]
+    fractions: [one-half, one-quarter, three-quarters]

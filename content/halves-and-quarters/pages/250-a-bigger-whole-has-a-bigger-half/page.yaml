@@ -1,0 +1,9 @@
+title: "A bigger whole has a bigger half"
+hesap:
+  scene: parts/cut
+  tap: shade
+  written: true
+  wholes:
+    - { shape: square, size: 6, id: big, cuts: [{ angle: 0 }] }
+    - { shape: square, size: 4, id: small, cuts: [{ angle: 0 }] }
+  readout: [compare]

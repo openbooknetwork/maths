@@ -7,5 +7,4 @@ The three facts are under the box. Tap a fact to see which eggs it is about.
 - Tap [6 + 4 = 10](@written), and every egg lights up, because the two parts together fill the box.
 - Tap [10 − 4 = 6](@written-minus-second). The white eggs turn into dashed rings, since they are taken out, and the brown eggs that are left light up.
 - Tap `10 − 6 = 4` and say which eggs are taken out this time.
-
-Which fact with 6, 4 and 10 could go in the empty place beside `6 + 4 = 10`? It is `4 + 6 = 10`, the parts added the other way round.
+- Which fact with 6, 4 and 10 could go in the empty place beside `6 + 4 = 10`? It is `4 + 6 = 10`, the parts added the other way round.

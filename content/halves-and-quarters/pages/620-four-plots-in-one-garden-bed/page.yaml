@@ -1,0 +1,12 @@
+title: "Four plots in one garden bed"
+hesap:
+  scene: parts/cut
+  look: garden
+  wholes:
+    - shape: rectangle
+      size: [6, 4]
+      cuts:
+        - { angle: 0, at: -3, move: free }
+        - { angle: 0, at: 1, move: free }
+        - { angle: 0, at: 2, move: free }
+  readout: [parts, equal]

@@ -1,6 +1,6 @@
-The other way uses one distance and two angles. ρ is the straight distance from the origin to the point. Here it is [4](@rho).
-
-θ turns round the floor as before, and here it is [110°](@angle). The new angle φ tilts down from the z axis, and here it is [60°](@angle-phi). At φ = 0° the point is straight up, and at 90° it lies on the floor.
+The other way uses one distance and two angles. ρ is the straight distance from the origin to the point. Here it is
+[4](@rho). θ turns round the floor as before, and here it is [110°](@angle). The new angle φ tilts down from the z
+axis, and here it is [60°](@angle-phi). At φ = 0° the point is straight up, and at 90° it lies on the floor.
 
 The three numbers (ρ, θ, φ) are spherical coordinates. The height comes from φ alone:
 

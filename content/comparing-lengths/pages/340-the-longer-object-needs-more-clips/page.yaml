@@ -1,0 +1,8 @@
+title: "The longer object needs more clips"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: ribbon, length: 27, place: 1 }
+    - { kind: stick, length: 18, place: 2 }
+  unit: clip
+  readout: [count-ribbon, count-stick, difference]

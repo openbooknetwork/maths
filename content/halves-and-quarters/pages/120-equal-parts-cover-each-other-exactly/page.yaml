@@ -1,0 +1,9 @@
+title: "Equal parts cover each other exactly"
+hesap:
+  scene: parts/cut
+  wholes:
+    - shape: rectangle
+      cuts:
+        - { angle: 0, at: -1, move: slide }
+  fit: true
+  readout: [equal]

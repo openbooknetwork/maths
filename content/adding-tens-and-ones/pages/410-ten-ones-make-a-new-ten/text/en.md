@@ -3,11 +3,9 @@ more, you bundle ten of them into a ten, since ten ones are the same amount as o
 because it was not among the tens of either number. You count it with the other tens of the sum.
 
 Take `38 + 25`. 3 tens and 2 tens make 5 tens. 8 ones and 5 ones make 13 ones, which are a new ten and 3 ones. The
-new ten and the 5 tens make 6 tens, so the sum is 6 tens and 3 ones, 63.
-
-The new ten is easy to forget, and here forgetting it gives 53. So look at the ones first, and if they make 10 or
-more, the sum gets a new ten. When they make exactly 10, no ones are left, so the sum ends in 0, as in
-`38 + 22 = 60`.
+new ten and the 5 tens make 6 tens, so the sum is 6 tens and 3 ones, 63. The new ten is easy to forget, and here
+forgetting it gives 53. So look at the ones first, and if they make 10 or more, the sum gets a new ten. When they make
+exactly 10, no ones are left, so the sum ends in 0, as in `38 + 22 = 60`.
 
 The chart holds 38 in plain red, and 25 waits beside it in blue with dots.
 

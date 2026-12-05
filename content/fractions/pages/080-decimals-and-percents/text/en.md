@@ -1,6 +1,5 @@
-A fraction, a decimal and a percent can name the same number. [3/8](@a) is the decimal [0.375](@decimal-a) and the percent [37.5%](@percent-a).
-
-The bar sits over a number line from 0 to 1, and the shaded share ends at the value.
+A fraction, a decimal and a percent can name the same number. [3/8](@a) is the decimal [0.375](@decimal-a) and the
+percent [37.5%](@percent-a). The bar sits over a number line from 0 to 1, and the shaded share ends at the value.
 
 To write the fraction as a decimal, divide the numerator by the denominator:
 

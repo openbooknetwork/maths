@@ -1,0 +1,10 @@
+title: "When the ruler has no 0"
+hesap:
+  scene: measure/ruler
+  tool: ruler
+  from: 3
+  to: 15
+  objects:
+    - { kind: leaf, length: 6, place: 1, at: 3 }
+  written: true
+  readout: [left, right]

@@ -7,5 +7,4 @@ A question mark on the bar stands for the third number. With "the whole and a pa
 - On the "Use them as" switch, pick "the two parts" or "the whole and a part".
 - Set the third number on the "Third number" stepper.
 - Press Check. If it is wrong, a note compares the numbers to show which way to go.
-
-Once it is right, the bar is drawn to scale, as on "A row of counters becomes a bar", the facts of your family appear, and a line names the other family.
+- Once it is right, the bar is drawn to scale, as on "A row of counters becomes a bar", the facts of your family appear, and a line names the other family.

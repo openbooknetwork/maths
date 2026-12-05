@@ -1,0 +1,8 @@
+title: "Measure from the 0 mark"
+hesap:
+  scene: measure/ruler
+  tool: ruler
+  to: 15
+  objects:
+    - { kind: spoon, length: 11, place: 1, at: 1 }
+  readout: [left, right]

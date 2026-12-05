@@ -1,0 +1,7 @@
+title: "Write one half of 8"
+hesap:
+  scene: counters/share
+  n: 8
+  plates: 2
+  written: true
+  readout: [plate-1, plate-2, same]

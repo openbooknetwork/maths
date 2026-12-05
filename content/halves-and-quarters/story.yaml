@@ -1,0 +1,11 @@
+id: halves-and-quarters
+title: "Halves and quarters"
+cover_dark: halves-and-quarters-cover-dark-50bb46
+cover: halves-and-quarters-cover-light-f4c6b9
+level: beginner
+draft: true
+summary: "Cut a shape into two or four equal parts to make halves and quarters, and see that two quarters make a half. Then share a set of counters onto two or four plates to find half and a quarter of it."
+languages: [en]
+default_language: en
+hesap:
+  cover: { page: share-a-chocolate-bar, caption: "A chocolate bar of 12 pieces in its wrapper above two empty plates, ready to be shared." }

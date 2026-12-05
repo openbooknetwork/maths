@@ -8,8 +8,6 @@ Start at 0. The first jump crosses the first row to 10, its last cell. Each jump
 20, 30 and the other tens up to 100 fill the last column. Counting back from 100 goes up the same column, 90, 80 and
 on to 10, and then back to 0.
 
-The point starts on the 0 left of the square.
-
-- Press Jump ten times, and say each number aloud. Watch the cells that light up: after 10, each one is under the one
-  before, and together they fill the last column.
+- The point starts on the 0 left of the square. Press Jump ten times, and say each number aloud. Watch the cells that
+  light up: after 10, each one is under the one before, and together they fill the last column.
 - Then press "Jump back" ten times and count back up the column.

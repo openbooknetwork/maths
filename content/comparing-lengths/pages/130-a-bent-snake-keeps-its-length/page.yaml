@@ -1,0 +1,7 @@
+title: "A bent snake keeps its length"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: snake, length: 36, place: 1, bent: true }
+    - { kind: snake, length: 36, place: 2 }
+  reading: true

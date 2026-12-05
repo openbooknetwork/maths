@@ -1,0 +1,10 @@
+title: "A quarter is a half of a half"
+hesap:
+  scene: parts/cut
+  tap: shade
+  halve: true
+  wholes:
+    - shape: circle
+      cuts:
+        - { angle: 0 }
+  readout: [shaded, name]

@@ -1,0 +1,11 @@
+title: "Three quarters is three of four equal parts"
+hesap:
+  scene: parts/cut
+  tap: shade
+  written: true
+  wholes:
+    - shape: rectangle
+      cuts:
+        - { angle: 0 }
+        - { angle: 90 }
+  readout: [shaded, name]

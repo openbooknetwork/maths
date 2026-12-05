@@ -1,0 +1,6 @@
+title: "The better unit"
+hesap:
+  scene: measure/sort
+  things: [stamp, bus, pencil, room, shoe, car]
+  reading: true
+  readout: [sorted]

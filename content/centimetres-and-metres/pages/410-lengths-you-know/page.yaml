@@ -1,0 +1,10 @@
+title: "Lengths you know"
+hesap:
+  scene: measure/ruler
+  tool: strip
+  to: 20
+  objects:
+    - { kind: hand, place: 1, at: 0 }
+    - { kind: fingernail, place: 2, at: 10 }
+  measure: true
+  readout: [length-hand, length-fingernail]

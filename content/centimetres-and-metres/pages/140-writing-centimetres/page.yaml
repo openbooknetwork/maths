@@ -1,0 +1,9 @@
+title: "Writing centimetres"
+hesap:
+  scene: measure/ruler
+  tool: none
+  objects:
+    - { kind: crayon, length: 9, place: 1, laid: [0, 1, 2, 3, 4, 5, 6, 7, 8] }
+  unit: cube
+  label: true
+  readout: [count]

@@ -6,6 +6,7 @@ Here is the rule at work for x = [2](@x):
 
 Each x and its y make a point (x, y). The graph of the rule is all of those points at once, so it shows the whole rule in one picture.
 
-Drag the point along the graph, or tap anywhere on the figure. The dashed lines read x on the horizontal axis and y on the vertical one.
-
-Pick another rule under the graph. The line bends into a parabola, a cubic or a sine wave, and the point keeps its x. The working above follows the rule you pick.
+- Drag the point along the graph, or tap anywhere on the figure. The dashed lines read x on the horizontal axis and y
+  on the vertical one.
+- Pick another rule under the graph. The line bends into a parabola, a cubic or a sine wave, and the point keeps its
+  x. The working above follows the rule you pick.

@@ -1,0 +1,7 @@
+title: "The longer the unit, the fewer you need"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: ribbon, length: 30, place: 1 }
+  unit: { segment: [clip, pencil], start: clip }
+  readout: [clips, pencils]

@@ -1,0 +1,8 @@
+title: "Metres and centimetres together"
+hesap:
+  scene: measure/ruler
+  tool: tape
+  to: 200
+  pull: 100
+  metre: true
+  readout: [length, metres]

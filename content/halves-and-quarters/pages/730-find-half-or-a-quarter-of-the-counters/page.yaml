@@ -1,0 +1,4 @@
+title: "Find half or a quarter of the counters"
+hesap:
+  scene: counters/share
+  challenge: { goal: fraction-of-set, fractions: [one-half, one-quarter], n: [4, 20] }

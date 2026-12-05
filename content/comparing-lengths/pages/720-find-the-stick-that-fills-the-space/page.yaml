@@ -1,0 +1,4 @@
+title: "Find the stick that fills the space"
+hesap:
+  scene: measure/line-up
+  challenge: { goal: fill, space: [24, 60], sticks: [4, 5] }

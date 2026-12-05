@@ -1,0 +1,8 @@
+title: "Put a wrong quarter right"
+hesap:
+  scene: counters/share
+  n: 12
+  plates: 4
+  on: [4, 0, 0, 0]
+  written: true
+  readout: [plate-1, plate-2, plate-3, plate-4, same]

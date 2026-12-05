@@ -5,7 +5,5 @@ The shopkeeper puts the pencils for each order in a tray on the counter. Say a c
 The slip on the counter is for an order of [37](@order). On the shelf, the number beside the pack is [6](@supply-tens) and the number beside the pencil is [2](@supply-ones). Work out how many packs go into the tray, how many to open and how many pencils to put in. Then fill the tray:
 
 - Drag a pack or a pencil onto the tray, or tap it on the shelf.
-- Tap the Packs column to open its last pack. The "Pencils in the tray" readout stays the same, since the pack's ten pencils are still in the tray.
+- Tap the Packs column to open its last pack. The "Pencils in the tray" readout stays the same, since the pack's ten pencils are still in the tray. Opening one pack more than you need still works, because a tray with one pack fewer and ten pencils more shows 37 as well.
 - Drag a pencil off the tray to send it back.
-
-Opening one pack more than you need still works, because a tray with one pack fewer and ten pencils more shows 37 as well.

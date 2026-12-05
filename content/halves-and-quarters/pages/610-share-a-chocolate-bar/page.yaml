@@ -1,0 +1,8 @@
+title: "Share a chocolate bar"
+hesap:
+  scene: counters/share
+  look: chocolate
+  n: 12
+  plates: { segment: [2, 4], start: 2 }
+  written: true
+  readout: [tray, plate-1, same]

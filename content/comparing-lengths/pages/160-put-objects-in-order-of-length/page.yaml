@@ -1,0 +1,9 @@
+title: "Put objects in order of length"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: stick, length: 25 }
+    - { kind: crayon, length: 10 }
+    - { kind: straw, length: 21 }
+    - { kind: pencil, length: 18 }
+  order: shortest-first

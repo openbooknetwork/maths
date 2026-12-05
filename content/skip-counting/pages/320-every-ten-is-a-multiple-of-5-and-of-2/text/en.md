@@ -10,9 +10,7 @@ ten, so they fill two columns. 60 is a ten, so it is in all three counts. 65 is 
 odd and not a ten. 64 ends in 4, so it is even and in the twos, but neither the fives nor the tens land on a number
 that ends in 4.
 
-Each button lights a whole count, and a second press turns it off.
-
 - Press "Count in fives", then "Count in tens". The tens get a tint and a ring, and the "In both counts" readout
-  counts them.
+  counts them. A second press turns a count off.
 - Press "Count in twos" too and find the cells with a tint, a ring and a thick border. The readout, now "In all three
   counts", still reads 10, because those cells are the tens.

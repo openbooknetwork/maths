@@ -1,0 +1,8 @@
+title: "No gaps and no overlaps"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: straw, length: 24, place: 1, laid: [2, 5, 9, 11, 14, 18, 21] }
+  unit: clip
+  lay: free
+  readout: [count, gaps, overlaps]

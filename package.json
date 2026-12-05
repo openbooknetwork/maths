@@ -10,8 +10,8 @@
     "cover": "node scripts/cover.mjs"
   },
   "dependencies": {
-    "@openbooknetwork/hesap": "^0.4.0",
-    "@openbooknetwork/kitap": "^0.8.0"
+    "@openbooknetwork/hesap": "^0.4.1",
+    "@openbooknetwork/kitap": "^0.9.2"
   },
   "description": "Open Maths Book: mathematical ideas stepped through on the page, an educational project",
   "version": "0.4.0",

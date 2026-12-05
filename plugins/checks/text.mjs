@@ -4,7 +4,9 @@
 //   page          a sentence speaks of the page or the screen, or says what "opens with"
 //   punctuation   an em dash, a semicolon or a middle dot
 // A note is printed for the reviewer to weigh, and the check still ends ok:
-//   length        a text has more than 300 words, and plugins/checks/text.yaml does not list its page under long
+//   length        a text has more than 250 words, and plugins/checks/text.yaml does not list its page under long
+//   shape         a text has more than four paragraphs, more than three beside a list, a second list, or a list of
+//                 more than five items
 //   screen        a sentence before the part about the figure reports what a readout shows or a line reads
 //   control       the first paragraph, which teaches the idea, names a control. A challenge may, since it opens on
 //                 what is asked.
@@ -25,7 +27,9 @@ const CONTROL = /\b(press|tap|drag|click|readouts?|button|stepper|slider)\b|\bRo
 const FIGURE = /\bfigure\b/i;
 // A page whose story is about a book speaks of that book's pages.
 const BOOK = ['number-line/a-bookmark-at-page-75'];
-const BUDGET = 300; // The guide for a text's length, by "How long" in agents/text.md. Clarity comes first.
+const BUDGET = 250; // The limit on a text's length, by "How long" in agents/text.md.
+const PARAGRAPHS = 4, ITEMS = 5; // The limits of "The shape" in agents/text.md. A list stands in place of one paragraph.
+const ALONE = /^\[[^\]]*\]\(@[\w-]+\)\s*$/; // A line that is one link and nothing else: a calculation set out alone.
 const MIN_WORDS = 6; // A shorter sentence, such as "Try it on the figure.", may stand on many pages.
 
 // plain drops what a rule does not read: a live value's link, the marks round a number sentence and the list marker.
@@ -56,12 +60,16 @@ export default function text({ root, story, pages, rel, loadYaml, note }) {
     for (const [rule, re] of [['page', BOOK.includes(`${story}/${page.id}`) ? null : PAGE], ['punctuation', PUNCTUATION]]) {
       if (re && (re.test(title) || re.test(`${title}.`))) { add(`${rel(path.join(page.dir, 'page.yaml'))}:1 ${rule}: "${title}"`); break; }
     }
-    let para = 0, figure = false;
+    // a numbered line inside a paragraph is a sentence that wrapped after a number, as markdown reads it
+    let para = 0, figure = false, paras = 0, lists = 0, items = 0, most = 0, block = '';
     const words = fs.readFileSync(file, 'utf8').split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).length;
-    if (words > BUDGET && !allowed[`${story}/${page.id}`]) weigh(`${at(1)} length: ${words} words, the guide is ${BUDGET}`);
+    if (words > BUDGET && !allowed[`${story}/${page.id}`]) weigh(`${at(1)} length: ${words} words, the limit is ${BUDGET}`);
     fs.readFileSync(file, 'utf8').split('\n').forEach((raw, k) => {
-      if (!raw.trim()) { para++; return; }
+      if (!raw.trim()) { para++; block = ''; return; }
       const l = plain(raw), step = /^\s*[-*] /.test(raw);
+      if (/^\s*[-*] /.test(raw) || (/^\s*\d+\. /.test(raw) && block !== 'para')) { if (block !== 'list') { lists++; items = 0; } items++; block = 'list'; most = Math.max(most, items); }
+      else if (ALONE.test(raw)) block = block || 'formula'; // a calculation on its own line belongs to the paragraph before
+      else if (block !== 'list' || !/^\s/.test(raw)) { if (block !== 'para') paras++; block = 'para'; }
       if (FIGURE.test(l) || step) figure = true;
       const say = (rule, re, tell = add) => { const m = l.match(re); if (m) tell(`${at(k + 1)} ${rule}: ${m[0]}`); };
       if (!BOOK.includes(`${story}/${page.id}`)) say('page', PAGE);
@@ -76,6 +84,12 @@ export default function text({ root, story, pages, rel, loadYaml, note }) {
         if (samples.has(id)) sampled.set(id, [...(sampled.get(id) ?? []), { page, line: `${at(k + 1)} sample: "${s}"` }]);
       }
     });
+    const shape = [];
+    if (lists > 1) shape.push(`${lists} lists, the limit is 1`);
+    if (most > ITEMS) shape.push(`a list of ${most} items, the limit is ${ITEMS}`);
+    const room = PARAGRAPHS - Math.min(lists, 1);
+    if (paras > room) shape.push(`${paras} paragraphs, the limit is ${room}${lists ? ' beside a list' : ''}`);
+    if (shape.length) weigh(`${at(1)} shape: ${shape.join(', ')}`);
   }
   for (const hits of sampled.values()) if (hits.length > 1) for (const h of hits) if (h.page.checked) note(h.line);
   return problems;

@@ -1,0 +1,11 @@
+id: centimetres-and-metres
+title: "Centimetres and metres"
+cover_dark: centimetres-and-metres-cover-dark-a2a3eb
+cover: centimetres-and-metres-cover-light-cf3d4f
+level: beginner
+draft: true
+summary: "A centimetre is the same length for everyone. Measure with a ruler from 0 and from any mark, read a tape in metres and centimetres, and estimate a length from lengths you know before you check it."
+languages: [en]
+default_language: en
+hesap:
+  cover: { page: measure-from-the-0-mark, caption: "A spoon lies on a ruler in centimetres, from the 1 mark to the 12 mark." }

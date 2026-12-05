@@ -1,0 +1,8 @@
+title: "What comes after comparing lengths"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: ribbon, length: 24, place: 1 }
+  unit: clip
+  ruler: true
+  readout: [count]

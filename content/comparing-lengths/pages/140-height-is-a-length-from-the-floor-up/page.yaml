@@ -1,0 +1,9 @@
+title: "Height is a length from the floor up"
+hesap:
+  scene: measure/line-up
+  look: floor
+  objects:
+    - { kind: child, length: 120, place: 1 }
+    - { kind: child, length: 114, place: 3 }
+  boxes: [0, 0, 20]
+  reading: true

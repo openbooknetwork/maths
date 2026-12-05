@@ -1,0 +1,8 @@
+title: "Width is a length across"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: box, length: 36, place: 1, fixed: true }
+    - { kind: book, length: 30 }
+  words: wide
+  reading: true

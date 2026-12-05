@@ -1,0 +1,11 @@
+title: "Cubes make a ruler"
+hesap:
+  scene: measure/ruler
+  tool: blank
+  to: 12
+  objects:
+    - { kind: carrot, length: 8, place: 1, at: 0 }
+  unit: cube
+  build: true
+  clear: true
+  readout: [count]

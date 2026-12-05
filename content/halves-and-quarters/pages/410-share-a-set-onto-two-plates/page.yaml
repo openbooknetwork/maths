@@ -1,0 +1,6 @@
+title: "Share a set onto two plates"
+hesap:
+  scene: counters/share
+  n: 10
+  plates: 2
+  readout: [plate-1, plate-2, same]

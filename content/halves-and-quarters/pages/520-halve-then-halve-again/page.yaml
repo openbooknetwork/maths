@@ -1,0 +1,8 @@
+title: "Halve, then halve again"
+hesap:
+  scene: counters/share
+  n: 20
+  plates: 2
+  halve: true
+  written: true
+  readout: [plate-1, plate-1a, plate-1b, same]

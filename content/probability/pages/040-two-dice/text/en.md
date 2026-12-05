@@ -6,6 +6,6 @@ The picked sum is [7](@pick), and [6](@ways-pick) cells make it. Its probability
 
 [P(7) = 6/36 = 1/6 ≈ 0.167](@formula-p-pick)
 
-Seven has the most cells. Two and twelve have one cell each, a chance of [1/36](@p-2).
-
-Press Start and watch the bars build a peak at 7. The short line across each bar marks the count that sum can expect. Pick another sum and compare its bar with its line.
+Seven has the most cells. Two and twelve have one cell each, a chance of [1/36](@p-2). Press Start and watch the bars
+build a peak at 7. The short line across each bar marks the count that sum can expect. Pick another sum and compare
+its bar with its line.

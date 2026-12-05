@@ -1,0 +1,11 @@
+title: "Quarters from corner to corner"
+hesap:
+  scene: parts/cut
+  look: sandwich
+  middle: true
+  wholes:
+    - shape: square
+      cuts:
+        - { angle: 0, move: turn }
+        - { angle: 90, move: turn }
+  readout: [parts, equal]

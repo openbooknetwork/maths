@@ -1,0 +1,10 @@
+title: "How one half is written"
+hesap:
+  scene: parts/cut
+  tap: shade
+  written: true
+  wholes:
+    - shape: rectangle
+      cuts:
+        - { angle: 0 }
+  readout: [parts, shaded]

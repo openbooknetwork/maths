@@ -1,0 +1,9 @@
+title: "Cut a piece of cloth at a market stall"
+hesap:
+  scene: measure/ruler
+  look: stall
+  tool: tape
+  to: 200
+  objects:
+    - { kind: cloth, length: 40, stretch: true }
+  readout: [length]

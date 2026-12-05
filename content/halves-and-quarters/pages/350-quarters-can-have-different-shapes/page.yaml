@@ -1,0 +1,17 @@
+title: "Quarters can have different shapes"
+hesap:
+  scene: parts/cut
+  tap: shade
+  wholes:
+    - shape: rectangle
+      id: cross
+      cuts:
+        - { angle: 0 }
+        - { angle: 90 }
+    - shape: rectangle
+      id: strips
+      cuts:
+        - { angle: 90, at: -1 }
+        - { angle: 90 }
+        - { angle: 90, at: 1 }
+  readout: [compare]

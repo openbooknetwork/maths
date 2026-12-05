@@ -1,0 +1,11 @@
+title: "Count strides across a hall"
+hesap:
+  scene: measure/ruler
+  look: hall
+  tool: tape
+  marks: m
+  spaces:
+    - { kind: hall, length: 730, place: 1 }
+  unit: stride
+  measure: true
+  readout: [count, metres]

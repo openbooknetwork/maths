@@ -5,7 +5,6 @@ When you count on along the line, each number you say is one jump to the right. 
 The point starts on 14.
 
 - Press "Jump right" three times, and say each number the point lands on.
+- The Jumps readout counts your jumps. It shows [0](@jumps) now, and after your three jumps to 17 it shows 3, one jump for each number you said.
 - Press "Jump left" five times. The first three presses take back your jumps, and the last two count back to 13 and 12.
 - Drag the point to another mark to count from a new number.
-
-The Jumps readout counts your jumps. It shows [0](@jumps) now, and after your three jumps to 17 it shows 3, one jump for each number you said.

@@ -1,0 +1,4 @@
+title: "Draw a line from a mark"
+hesap:
+  scene: measure/ruler
+  challenge: { goal: draw-line, length: [3, 10], at: [1, 5], to: 15 }

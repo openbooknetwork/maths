@@ -1,0 +1,10 @@
+title: "A rug for the hall"
+hesap:
+  scene: measure/line-up
+  look: hall
+  spaces:
+    - { kind: hall, length: 240, place: 2 }
+  objects:
+    - { kind: rug, length: 180, place: 1, at: 30 }
+    - { kind: rug, length: 150, place: 3, at: 90 }
+  reading: true

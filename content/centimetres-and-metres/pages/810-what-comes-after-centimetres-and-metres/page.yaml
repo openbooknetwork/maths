@@ -1,0 +1,8 @@
+title: "What comes after centimetres and metres"
+hesap:
+  scene: measure/ruler
+  tool: tape
+  pull: 20
+  objects:
+    - { kind: board, length: 60, place: 1, at: 0, fixed: true }
+  readout: [length]

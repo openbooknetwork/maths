@@ -1,0 +1,7 @@
+title: "Measure with paper clips"
+hesap:
+  scene: measure/line-up
+  objects:
+    - { kind: snake, length: 24, place: 1 }
+  unit: clip
+  readout: [count]

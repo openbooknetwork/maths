@@ -6,6 +6,5 @@ The figure shows the throw with counters in place of dots. The round red counter
 
 - Drag a blue counter onto the frames, or tap it.
 - Tap a blue counter in the frames to send it back to the tray.
+- When the tray is empty, count every counter in the frames. The "Counters in the frames" readout shows [5](@sum) now and goes up by 1 with each counter you join, so at the end it matches your count. That number is how many squares the piece moves.
 - Press Roll for a new throw.
-
-When the tray is empty, count every counter in the frames. The "Counters in the frames" readout shows [5](@sum) now and goes up by 1 with each counter you join, so at the end it matches your count. That number is how many squares the piece moves.

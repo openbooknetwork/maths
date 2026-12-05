@@ -1,0 +1,5 @@
+Shade the fraction of the shape that the goal line names, then press Check. First work out how many parts make one quarter. When the shape is cut into 4 equal parts, each part is one quarter. When it is cut into more equal parts, every quarter holds the same number of them, because the quarters are all the same size and so are the parts. So find one quarter of the shape and count the parts in it. Then shade that many parts for each quarter you need. One half is two quarters, and three quarters is three.
+
+Picture a square cut into 16 equal parts, in 4 rows of 4. The 4 rows are the same size, so they are the 4 quarters of the square, and each quarter is one row of 4 parts. Three quarters of the square is 3 rows. 4 parts and 4 parts and 4 parts make 12, so to shade three quarters of this square you shade 12 parts.
+
+A tap on a part shades it, and a second tap clears it. Check takes one press for each shape, so count your shaded parts before you press it. If they cover too little or too much of the shape, a note says so. Press "Another one" for a new shape and a new fraction.

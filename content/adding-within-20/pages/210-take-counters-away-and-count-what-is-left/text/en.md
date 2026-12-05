@@ -6,6 +6,5 @@ In the figure, the ten frames are the bowl, and each of the 9 round red counters
 
 - Tap a counter to take it away. An empty dashed ring takes its place, so you can still see how many there were at the start.
 - Take 4 counters away, and count the counters that are left.
+- The "Left" readout shows [9](@left) now, and it goes down by 1 each time you take a counter away. With 4 rings in the frames it shows 5, and those 5 counters are the 5 apples still in the bowl.
 - Tap a ring to put its counter back, and try taking away a different number.
-
-The "Left" readout shows [9](@left) now, and it goes down by 1 each time you take a counter away. With 4 rings in the frames it shows 5, and those 5 counters are the 5 apples still in the bowl.

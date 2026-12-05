@@ -24,7 +24,7 @@ England, Japan and the United States teach these by the end of grade 2, apart fr
 | 9 | `skip-counting` | Skip counting | counting in 2s, 5s, 10s and 100s | `counting` | US G2 |
 | 10 | `halves-and-quarters` | Halves and quarters | equal parts of a shape and of an amount | `counting` | Japan G2, US G2 |
 | 11 | `comparing-lengths` | Comparing lengths | side by side, with a third object, with units such as paper clips | `more-and-less` | US G1 |
-| 12 | `centimetres-and-metres` | Centimetres and metres | the ruler, standard units, estimating a length | `comparing-lengths`, `number-line` | Japan G2, US G2 |
+| 12 | `centimetres-and-metres` | Centimetres and metres | the ruler, standard units, estimating a length | `comparing-lengths`, `number-line`, `adding-within-20` | Japan G2, US G2 |
 | 13 | `telling-the-time` | Telling the time | o'clock, half past, quarter past, five minutes | `skip-counting`, `halves-and-quarters` | US G2 |
 | 14 | `the-calendar` | The calendar | days, weeks, months, years, leap years | `counting` | England Y3 |
 | 15 | `money` | Money | coins and notes, making an amount, giving change | `adding-tens-and-ones` | US G4 for problems |

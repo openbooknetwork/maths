@@ -1,0 +1,8 @@
+title: "A metre is written m"
+hesap:
+  scene: measure/ruler
+  tool: tape
+  to: 150
+  pull: 100
+  marks: { segment: [cm, m], start: cm }
+  readout: [length]

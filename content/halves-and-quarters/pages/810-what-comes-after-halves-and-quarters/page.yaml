@@ -1,0 +1,11 @@
+title: "What comes after halves and quarters"
+hesap:
+  scene: parts/cut
+  wholes:
+    - shape: square
+      cuts:
+        - { angle: 0 }
+        - { angle: 90 }
+  tap: shade
+  written: true
+  readout: [name]

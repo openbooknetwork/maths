@@ -1,0 +1,10 @@
+title: "Measure a long jump"
+hesap:
+  scene: measure/ruler
+  look: pit
+  tool: tape
+  to: 200
+  pull: 10
+  spaces:
+    - { kind: jump, length: 185 }
+  readout: [length, metres]

@@ -1,0 +1,9 @@
+title: "A triangle cut through its middle"
+hesap:
+  scene: parts/cut
+  middle: true
+  wholes:
+    - shape: triangle
+      cuts:
+        - { angle: 90, move: turn }
+  readout: [parts, equal]

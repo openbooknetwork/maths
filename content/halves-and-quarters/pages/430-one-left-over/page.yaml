@@ -1,0 +1,8 @@
+title: "One left over"
+hesap:
+  scene: counters/share
+  n: { stepper: [2, 20], start: 7 }
+  plates: 2
+  pair: auto
+  written: true
+  readout: [plate-1, plate-2, over]

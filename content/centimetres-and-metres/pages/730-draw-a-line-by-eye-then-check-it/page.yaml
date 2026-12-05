@@ -1,0 +1,4 @@
+title: "Draw a line by eye, then check it"
+hesap:
+  scene: measure/ruler
+  challenge: { goal: estimate-line, length: [3, 18], within: 2 }

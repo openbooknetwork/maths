@@ -1,0 +1,8 @@
+title: "Will the sofa go through the doorway?"
+hesap:
+  scene: measure/line-up
+  look: rooms
+  objects:
+    - { kind: sofa, length: 85 }
+  spaces:
+    - { kind: doorway, length: 90 }

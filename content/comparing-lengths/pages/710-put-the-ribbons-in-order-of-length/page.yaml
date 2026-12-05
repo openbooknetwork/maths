@@ -1,0 +1,10 @@
+title: "Put the ribbons in order of length"
+hesap:
+  scene: measure/line-up
+  challenge:
+    goal: in-order
+    kind: ribbon
+    objects: [4, 4]
+    length: [12, 60]
+    apart: 4
+    order: [shortest-first, longest-first]
