@@ -1,7 +1,7 @@
 # Cloud runs
 
-For a story built in a Claude Code cloud session, where no user sits at the terminal. The steps of
-`agents/overseer.md` hold, with the changes below. Do not stop to ask the user: the run ends with the pull
+For a story built in a Claude Code cloud session, where no user sits at the terminal. `agents/overseer.md` holds,
+with the changes below. Do not stop to ask the user: the run ends with the pull
 request it opens itself.
 
 ## The environment
@@ -10,42 +10,47 @@ The session holds this repository alone, with the engine as npm released it. Sta
 edits mode: it reads `.claude/settings.json`, whose rules let every command run and whose hooks check the work. A
 hook installs the packages with `npm ci` as the session starts, so the environment needs no setup script.
 
-The network needs the curriculum sites and the addresses of `references.urls`. A run that starts at `pages` is
-served by a list of those hosts. A run with `research` needs full access, since the researcher finds its addresses
+The network needs the curriculum sites and the addresses of `references.urls`. A run that starts at `build` is
+served by a list of those hosts. A run with `outline` needs full access, since the researcher finds its addresses
 as it searches.
 
 First, in every session:
 
-1. `node scripts/fetch-curricula.mjs`, and `./node_modules/.bin/kitap sources <story>` where the story has a
+1. `uv sync`, which installs Winslow and the workflows' packages into `.venv/`. Then start the Winslow server in
+   the background, as "The run" in `agents/overseer.md` says. A container holds no review round. Where the run
+   goes on with a story whose reviews passed elsewhere, run `uv run python -m story.tools.adopt <story>` first, as
+   "What the plan folder holds" there says.
+2. `node scripts/fetch-curricula.mjs`, and `./node_modules/.bin/kitap sources <story>` where the story has a
    `references.urls`. Git leaves both sets of files out, and every checker reads them.
-2. `node scripts/shots.mjs counting .cache/probe how-many-apples-are-on-the-stall`. It proves that the container
+3. `node scripts/shots.mjs counting .cache/probe how-many-apples-are-on-the-stall`. It proves that the container
    has a browser the captures can run. Where it finds none, set `CHROME_PATH`, and where there is none, stop and
    say so: a review with no capture checks nothing about the figure.
 
 ## The engine
 
-The engine is built in `../hesap`, which a cloud session does not hold. So a cloud run takes the story as far as
-the released engine draws it. The test is `./node_modules/.bin/kitap check <story>` after `order`: it names each
-scene and field the released engine lacks.
+The engine is built in `../hesap`, which a cloud session does not hold. So `link-engine`, `build-family` and
+`verify-family` are skipped, and a cloud run takes the story as far as the released engine draws it.
 
-- **It names none.** The step `engine` has no work, and the run goes on through `pages` and `story`.
-- **It names one.** The run ends after `order`. Its pull request holds the plans and the page files, and its text
-  lists what the check named. The engine is built on the user's machine, with
-  `/build-story <story> local engine engine`, and released. The second cloud run is
-  `/build-story <story> cloud pages pages`, on a branch that holds the merged plans and `package.json` with its
-  lock at the released version. `story` then runs locally, where a fault of the figure is fixed in the same
-  session.
-- **A fault of the figure.** An open fault with `owner: engine-author` ends the run where it is found, with a
-  draft pull request that lists it. No step of a cloud run audits a figure it knows is wrong.
+- **The released engine draws every page.** `build` goes on through the texts, their review and the audit.
+- **It lacks a scene or a field.** `write-texts` of each section that needs it is blocked, with the message that
+  the engine does not draw the section's pages. The launcher ends, and the run ends with its pull request. It
+  holds the plans and the page files, and its text lists what `./node_modules/.bin/kitap check <story>` names. The
+  engine is built on the user's machine, by running `build` there with `/build-story <story> local build`, and
+  released. A second cloud run of `build` is on a branch that holds `package.json` with its lock at the released
+  version.
+- **A fault of the figure.** A cloud reviewer or auditor has no `engine-<family>` file in its round, so it writes
+  the fault into its report. Read the reports in `.winslow/local/agents/` as the launcher ends: such a fault ends
+  the run with a draft pull request that lists it. No cloud run audits a figure it knows is wrong.
 
 ## Rulings
 
-Every step where the overseer waits for the user is yours to rule, and so is what a lead sends up: the brief at
-`final-brief`, the Headers at `order`, a coined term, a sense of the glossary a story wants changed, a page over
-250 words, a fault left open after the audit's last recheck. Take the careful side: keep the glossary's sense and
-word the text round it, cut or split a long page before you list it under `long`, and take a challenge out where
-it cannot be made fair. Write each ruling into `decisions.md` as `cloud ruling: <what>, since <reason>`, so the
-review reads them in one place.
+Every task where the overseer waits for the user is yours to rule, and so is what a report leaves for a ruling: the
+terms at `agree-terms`, with each coined term and each sense of the glossary a story wants changed, the points
+against the brief at `settle-brief`, the brief at `agree-brief`, the Headers at `agree-headers`, a page over 250
+words, a failure left open at a reviewer's limit of rounds. Write each ruling where its task's file says. Take the
+careful side: keep the glossary's sense and word the text round it, cut or split a long page before you list it
+under `long`, and take a challenge out where it cannot be made fair. Write each ruling also into `decisions.md` as
+`cloud ruling: <what>, since <reason>`, so the review reads them in one place.
 
 An address the researcher cannot fetch is ruled the same way: the section goes on with what was read, and the
 unread address goes into `decisions.md` as a cloud ruling.
@@ -56,7 +61,7 @@ Where `content/<story>/.plan/brief.md` is missing, stop and say so. A brief is w
 
 You make the commits, on the session's branch and never on `main`. Commit at the end of each step, by paths, with
 the step's name in the message, and push the branch each time: a container that is taken away keeps nothing that
-was not pushed.
+was not pushed. The paths are those of "Commits" in `agents/overseer.md`.
 
 ## What stays with the user
 
@@ -69,11 +74,12 @@ was not pushed.
 
 ## The pull request
 
-When the story passes `story`, the run ends after `order` for the engine, or the bound on the audit's rounds stops
-it, push the branch and open the pull request yourself, into the branch the session started from, with the
-built-in GitHub tools or `gh api repos/{owner}/{repo}/pulls`: `gh pr create` is refused in a cloud session. Its
-text lists every cloud ruling of `decisions.md`, each page listed under `long`, each `new` scene and field the
-engine still lacks, and each fault still open with its id. Open it as a draft where the story did not pass.
+When the story passes `story`, or the launcher ends with work left that you cannot clear, such as a text that waits
+for the engine or a reviewer at its limit of rounds, push the branch and open the pull request yourself, into the
+branch the session started from, with the built-in GitHub tools or `gh api repos/{owner}/{repo}/pulls`: `gh pr
+create` is refused in a cloud session. Its text lists every cloud ruling of `decisions.md`, each page listed under
+`long`, each `new` scene and field the engine still lacks, and each task the launcher left, with its message. It
+names no AI as an author. Open it as a draft where the story did not pass.
 
 Two runs on two stories both add rows to `agents/glossary.md`. The second pull request to merge takes the first
 one's rows in before it merges.

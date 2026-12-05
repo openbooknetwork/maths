@@ -181,7 +181,7 @@ it teaches two ideas becomes two pages: propose the split in your report, with t
 differently on each page, since a second page needs its own thing to do on the figure. When the second idea has
 nothing new to do, keep one page and trim it.
 
-A page stays over 250 words only by a ruling. Name the page under `unresolved` in your report, with its word count
+A page stays over 250 words only by a ruling. Name the page in your report, with its word count
 and the reason in one sentence. The overseer then lists it under `long` in `plugins/checks/text.yaml` with that
 reason, or sends it back to be cut or split.
 

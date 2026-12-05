@@ -99,3 +99,4 @@ The state of each step of `agents/overseer.md`, and each decision with its reaso
 - Audit 5, 2026-11-22: pass. The note holds at 1 clip and at several, and the three challenges solve in one Check the taught way. The story passes its audits and waits for its cover, the hesap release and the user's read.
 - Cover from page 140, two children in a row with one on a box, made 2026-11-22.
 - The one-Check lock moved into hesap's `kit/goal.js` (`checkState`, `lock`, `frozen`, `restCheck`, a goal's `once`, `final` and `prompts`), 2026-11-23, 361 tests: three families carried their own copy. Behaviour is unchanged, checked by a verifier pass over the nine challenges of the three stories.
+- adopted for Winslow on 2026-12-05: the story as it stands is taken as agreed and reviewed

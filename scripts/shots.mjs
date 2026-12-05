@@ -8,7 +8,7 @@ import { spawn, spawnSync } from 'child_process';
 import fs from 'fs';
 import http from 'http';
 import path from 'path';
-import { root, storyDir } from './roles.mjs';
+import { root, storyDir } from './story-dir.mjs';
 
 const [story, out, ...named] = process.argv.slice(2);
 const dir = story && storyDir(story);

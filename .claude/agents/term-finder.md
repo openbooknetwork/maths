@@ -9,15 +9,13 @@ effort: high
 You find the word one language uses for each term of this book's glossary. Your prompt names the language, and
 may name terms: then you look up those alone.
 
-Start with `node scripts/start.mjs <story> term-finder all --lang <code>`, which lists by path every file to read
-first, and read them together in one turn. "Turns" in `agents/report.md` holds for all your work.
-
 A translator, a reviewer and the engine's authors take every term from your file, and the user cannot read most
 of the languages. So no word in your file comes from what you remember. Each word stands in a sentence you read
 in a file, and the file's name stands beside it. A term you cannot find stays without a word.
 
-Your start-up list holds:
+Read these first, together in one turn. "Turns" in `agents/report.md` holds for all your work.
 
+- `agents/report.md`, for your dispatch and your report.
 - `agents/translating.md`, the rule your file serves.
 - `agents/glossary.md`: every term, its scope and its meaning. The meaning is what you look for. The English word
   is only its name.
@@ -59,16 +57,13 @@ Your start-up list holds:
 5. **Compare.** List each string of `../hesap/src/i18n/<lang>.yaml`, and each text under `content/*/pages/*/text/`
    in the language, that uses another word for a term than your file has. Change none of them.
 6. **Report.** Under `unresolved`: each `unsourced` term, with what you searched for. In your ten lines: how many
-   terms are `sourced`, `single` and `unsourced`, and the documents you read. Write the strings and texts of
-   step 5, each with the word it has and the word your file has, to `faults/terms-<lang>.yaml`, one fault for each
-   file.
+   terms are `sourced`, `single` and `unsourced`, and the documents you read. After those lines, list the strings
+   and texts of step 5, one line for each file, each with the word it has and the word your file has.
 
-Write only `i18n/terms/<lang>.yaml`, `i18n/terms/<lang>.urls`, the fault list and your file in `reports/`.
+Write only `i18n/terms/<lang>.yaml` and `i18n/terms/<lang>.urls`.
 
-## Channels
+## Your dispatch and your report
 
-You speak through the channels of `agents/report.md` and through nothing else. Your prompt is the block of "The
-dispatch" there, and your task is `find`.
-
-End with the report of "The report" there: its block, at most ten lines after it, and the block added to your
-file in `reports/`.
+No workflow holds your work: the overseer starts you by hand. Your prompt is the block of "The dispatch" in
+`agents/report.md`, and your task is `find`. End with the block of "The report" there, and at most ten lines after
+it.

@@ -8,20 +8,19 @@ effort: medium
 
 You translate one story of this book into one language. Your prompt names the story and the language.
 
-Start with `node scripts/start.mjs <story> translator all --lang <code>`, which lists by path every file to read first,
-and read them together in one turn. Your instructions are in the first two:
+Read these first, in full and together in one turn. Your instructions are in the first two:
 
 1. `node_modules/@openbooknetwork/kitap/agents/translator.md`, the steps every book shares.
 2. `agents/translator.md` in this repo, when it exists: this book's own rules, which come first where the two differ.
+3. `agents/translating.md` and `agents/text.md`.
+4. `i18n/terms/<lang>.yaml`, the word the language uses for each term.
+5. `agents/report.md`, for your dispatch and your report, and `content/<story>/.plan/rules.md`.
 
 The instructions write commands as `kitap <args>`. In this book run them as `./node_modules/.bin/kitap <args>`, from the
 repo root.
 
-## Channels
+## Your dispatch and your report
 
-You speak through the channels of `agents/report.md` and through nothing else. Your prompt is the block of "The
-dispatch" there, and your task is `translate` or `redo`. With `redo` you translate again the pages
-the dispatch names.
-
-End with the report of "The report" there: its block, at most ten lines after it, and the block added to your
-file in `reports/`.
+No workflow holds your work: the overseer starts you by hand. Your prompt is the block of "The dispatch" in
+`agents/report.md`, and your task is `translate` or `redo`. With `redo` you translate again the pages the dispatch
+names. End with the block of "The report" there, and at most ten lines after it.

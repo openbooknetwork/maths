@@ -9,3 +9,9 @@ content/**/images/**/image.*
 
 # Reading a story is written from, fetched by kitap sources
 content/**/.references/
+
+# The Winslow workflows: their state, logs and environment
+.winslow/
+.venv/
+__pycache__/
+.pytest_cache/

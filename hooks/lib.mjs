@@ -1,13 +1,12 @@
 // What the hooks share. A hook reads one JSON object on its standard input. It finds the repo from its own path,
 // since an agent that works in ../hesap runs it from there.
 import fs from 'fs';
+import path from 'path';
 import { spawnSync } from 'child_process';
-import { root, ROLES } from '../scripts/roles.mjs';
+import { fileURLToPath } from 'url';
 
-export { root, ROLES };
+export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const input = () => { try { return JSON.parse(fs.readFileSync(0, 'utf8')); } catch { return {}; } };
-// the role of an agent type, with a plugin's prefix taken off
-export const role = type => String(type ?? '').split(':').pop();
 // run a command of the book from the repo root, and return what it printed
 export function run(command, args, timeout = 60000) {
   const r = spawnSync(command, args, { cwd: root, encoding: 'utf8', timeout });
