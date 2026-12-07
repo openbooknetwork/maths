@@ -14,7 +14,7 @@
     "@openbooknetwork/kitap": "^0.10.1"
   },
   "description": "Open Maths Book: mathematical ideas stepped through on the page, an educational project",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "devDependencies": {
     "wrangler": "^4.152.0"
   }
